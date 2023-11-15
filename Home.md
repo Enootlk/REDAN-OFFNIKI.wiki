@@ -146,4 +146,4 @@ Welcome to the REDAN-OFFNIKI wiki!
 "20-7"
 "13-7"
 "6-7"
-Created by Sashakiberbublik228 and Sisyandopala
+Created by Sashakiberbublik228 and Sisyandopala23
